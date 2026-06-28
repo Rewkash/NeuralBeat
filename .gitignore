@@ -1,0 +1,29 @@
+node_modules
+dist
+dist-ssr
+release
+.env
+.env.local
+*.local
+drizzle/
+
+# Capacitor
+android/
+ios/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI/tool generated
+.opencode/
+.serena/
+.oxlintrc.json
+start-dev.bat
+start-phone.bat

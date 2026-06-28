@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0E1116;
+  --color-foreground: #ffffff;
+  --color-card: #161A20;
+  --color-card-foreground: #ffffff;
+  --color-primary: #8c78f0;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1a1d24;
+  --color-secondary-foreground: #ffffff;
+  --color-muted: #1a1d24;
+  --color-muted-foreground: #6B6F78;
+  --color-accent: #22D3C3;
+  --color-accent-foreground: #0E1116;
+  --color-destructive: #FF5C72;
+  --color-border: #1E2228;
+  --color-input: #1E2228;
+  --color-ring: #22D3C3;
+  --radius: 1.25rem;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior-y: none;
+}
+
+/* Remove ugly focus outlines, tap highlights, and enable touch tracking on Recharts charts */
+.recharts-wrapper, .recharts-wrapper * {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+  touch-action: none !important; /* Prevents scroll interception, allowing Recharts to track finger */
+}
+
+.recharts-surface, .recharts-surface * {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+svg, svg * {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+svg:focus {
+  outline: none !important;
+}
